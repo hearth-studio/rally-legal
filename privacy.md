@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Rally Privacy Policy
 
-_Last updated: December 9, 2026_
+_Last updated: December 20, 2026_
 
 Rally ("the bot") is a Discord app for scheduling events and collecting RSVPs. It is run by Hearth ("we"). This policy explains what Rally stores, why, and how to get it deleted.
 
@@ -55,7 +55,8 @@ anyone who can see that channel.
 
 - **Discord** delivers all commands and button presses to Rally and displays its messages. Discord's own
   [Privacy Policy](https://discord.com/privacy) applies to your use of Discord.
-- **Hosting:** Rally runs on Oracle Cloud, which stores Rally's database and logs on its servers.
+- **Hosting:** Rally runs on a server rented from Cherry Servers in Lithuania (EU). The database, its
+  backups and the logs are stored on that server.
 - **Google Calendar:** the "Add to calendar" button is a plain link. If you click it, your browser opens
   Google Calendar with the event's title and time filled in, and Google's privacy policy applies. Rally
   itself does not contact Google or send it any data.
@@ -64,8 +65,7 @@ anyone who can see that channel.
 
 Rally writes technical logs to help fix bugs. They contain event numbers and error messages. When a request
 to Discord fails, the log can include the content of that request, such as an event's title or the user IDs
-being pinged. Logs are kept by Oracle Cloud for up to 30 days and are only used for
-debugging.
+being pinged. Logs are kept for up to 30 days and are only used for debugging.
 
 ## How long data is kept
 
